@@ -1,11 +1,6 @@
 <p align="center">
-  <img src="https://i.postimg.cc/VkyGGtBn/Tumblr-l-1525614667604169.gif" alt="Newbie">
+<img width="200" alt="Untitled76_20261220112648 (1)" src="https://github.com/user-attachments/assets/cb2f9517-38a0-4425-92aa-e8ae61c199dd" />
 </p>
 <div align="center">
-  <p>Newbie / Nines / 99 Newbie Fictionkin </p>
+  <p> $\color{#aec7d0}\text{nines.}$ $\color{#eee9dd}\text{follow}$ <a href="https://github.com/haIImarkcards">main!</a></p>
 </div>
-  <p align="center">Theistic Satanist (Satan is real and he loves me AND Newbie!!!)
-</p>
-
-<p align="center">my/cn 17 i don't really check alot of my stuff here
-</p>
