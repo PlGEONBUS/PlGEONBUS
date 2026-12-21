@@ -1,8 +1,9 @@
 <p align="center">
+<img width="100" src="https://komarev.com/ghpvc/?username=acornyjoke&color=eee9dd&style=plastic&label=stories+told&base=2008" alt="profile views" />
 <img width="1366" alt="pigeon banner1" src="https://github.com/user-attachments/assets/b7cfa5c4-ad23-4b66-b23f-ebe8ac68bc47" />
 </p>
 <div align="center">
-  <p> <img width="50" alt="pigeon icon" src="https://github.com/user-attachments/assets/fcd2fd2a-78f8-4ae3-9d82-6493c4bd328e" /> $\color{#aec7d0}\text{nines.}$ $\color{#eee9dd}\text{follow my}$ <a href="https://github.com/haIImarkcards">2nd main!</a> <img width="35"  alt="duckling icon" src="https://github.com/user-attachments/assets/da740956-72ba-47a5-8194-0fd91c38079f" />
+  <p> <img width="50" alt="pigeon icon" src="https://github.com/user-attachments/assets/fcd2fd2a-78f8-4ae3-9d82-6493c4bd328e" />ㅤㅤㅤㅤㅤ $\color{#aec7d0}\text{nines.}$ ㅤㅤㅤ$\color{#eee9dd}\text{follow my}$ <a href="https://github.com/haIImarkcards">2nd main!</a> ㅤㅤㅤㅤㅤ<img width="35"  alt="duckling icon" src="https://github.com/user-attachments/assets/da740956-72ba-47a5-8194-0fd91c38079f" />
 </p>
 
 <details>
