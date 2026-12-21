@@ -1,8 +1,9 @@
 <p align="center">
-<img width="1366" height="764" alt="pigeon banner1" src="https://github.com/user-attachments/assets/b7cfa5c4-ad23-4b66-b23f-ebe8ac68bc47" />
+<img width="1366" alt="pigeon banner1" src="https://github.com/user-attachments/assets/b7cfa5c4-ad23-4b66-b23f-ebe8ac68bc47" />
 </p>
 <div align="center">
-  <p> $\color{#aec7d0}\text{nines.}$ $\color{#eee9dd}\text{follow}$ <a href="https://github.com/haIImarkcards">main!</a></p>
+  <p> <img width="50" alt="pigeon icon" src="https://github.com/user-attachments/assets/fcd2fd2a-78f8-4ae3-9d82-6493c4bd328e" /> $\color{#aec7d0}\text{nines.}$ $\color{#eee9dd}\text{follow my}$ <a href="https://github.com/haIImarkcards">2nd main!</a> <img width="35"  alt="duckling icon" src="https://github.com/user-attachments/assets/da740956-72ba-47a5-8194-0fd91c38079f" />
+</p>
 
 <details>
 <summary>$\color{#eee9dd}\text{bus of 87}$</summary>
