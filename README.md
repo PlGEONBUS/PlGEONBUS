@@ -1,5 +1,5 @@
 <p align="center">
-<img width="100" src="https://komarev.com/ghpvc/?username=acornyjoke&color=eee9dd&style=plastic&label=stories+told&base=2008" alt="profile views" />
+<img width="100" src="https://komarev.com/ghpvc/?username=acornyjoke&color=eee9dd&style=flat+square&label=stories+told&base=2008" alt="profile views" />
 <img width="1366" alt="pigeon banner1" src="https://github.com/user-attachments/assets/b7cfa5c4-ad23-4b66-b23f-ebe8ac68bc47" />
 </p>
 <div align="center">
