@@ -26,5 +26,5 @@
 <details>
 <summary>$\color{#eee9dd}\text{gaylist}$</summary>
 
-  <p><a href="https://github.com/dead-blooming-roses">rose</a></p>
+  <p><a href="https://github.com/GHOSTFACE-MASK">rose</a></p>
 </div>
