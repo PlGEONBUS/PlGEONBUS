@@ -27,4 +27,8 @@
 <summary>$\color{#eee9dd}\text{gaylist}$</summary>
 
   <p><a href="https://github.com/GHOSTFACE-MASK">rose</a></p>
+</details>
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ybnfueoxts73bat3yulcw44wr4&cover_image=false&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+
 </div>
